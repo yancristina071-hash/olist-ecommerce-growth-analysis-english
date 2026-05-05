@@ -745,6 +745,5 @@ FROM short_reviews;
 
 ---
 **Related Resources**:
-- 📊 [Tableau Dashboard](#) *(link pending)*
 - 💻 [Jupyter Notebook Analysis](./olist_analysis_report.ipynb)
 - 📁 [Dataset Source: Kaggle — Olist Brazilian E-Commerce Public Dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
